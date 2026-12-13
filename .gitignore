@@ -1,0 +1,39 @@
+# ===== Rust / Cargo =====
+# 任意层级的 target 目录（三个子项目各自有 target/）
+target/
+# Rust 备份与调试产物
+*.rs.bk
+*.pdb
+*.profraw
+
+# Cargo.lock 策略：本项目均为可执行/工具项目，建议提交以锁定依赖版本。
+# 若某个 crate 是纯库且不希望锁定，可取消下面一行注释。
+# **/Cargo.lock
+
+# ===== 编译中间产物（防止 target 外的漏网之鱼）=====
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.rlib
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 日志 / 临时文件 =====
+*.log
+tmp/
+*.tmp
+
+# ===== Termux 本地存储映射 =====
+.storage/
